@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Assignment-1</title>
+</head>
+<body>
+
+<script>
+    var text = "hello, let’s do the coding!";
+    var newText = "";
+    var firstLetter = true;
+
+    for (var i = 0; i < text.length; i++) {
+        if (firstLetter && text[i] != " ") {
+            newText = newText + text[i].toUpperCase();
+            firstLetter = false;
+        } 
+        else {
+            newText = newText + text[i];
+        }
+
+        if (text[i] == " ") {
+            firstLetter = true;
+        }
+    }
+
+    document.write("newText = \"" + newText + "\"");
+</script>
+
+</body>
+</html>
