@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    function showmsg() {
+        fn=myform.fname.value;
+        ln=myform.lname.value;
+        gndr=myform.gender.value;
+        document.getElementById("data").innerHTML = `<h2>First name: ${fn}</h2><h2>Last name: ${ln}</h2><h2>Gender: ${gndr}</h2>`;
+        document.getElementById('data').style.display = 'block';
+    }
+</script>
+<body>
+    <form name="myform">
+        <h2 id="welcome_msg"></h2>
+        First name : <input type="text" id="fname"><br>
+        Last name : <input type="text" id="lname"><br>
+        Gender : <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <br>
+        <button type="button" onclick="showmsg()">Show Msg</button>
+        <div id="data"></div>
+    </form>
+</body>
+</html>
